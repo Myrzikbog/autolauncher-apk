@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
+  "versionCode": 9,
+  "versionName": "1.8",
   "apk": "AutoLauncher.apk",
-  "sha256": "a34f173df6159da5013d7ca418d391f41ac21a26d3977a7506088a2b54ce13ff",
-  "notes": "Мини-плеер поверх приложений, предупреждения ContraCam, обновление одной кнопкой, копия настроек, предупреждение об аккумуляторе."
+  "sha256": "f891e8bea67ec8a1fde3cea50630d6fd8b6bb79c8d8b5a0ae85fd55bcfdfc8d5",
+  "notes": "Удалённая диагностика на ваш сервер (Лаунчер → Удалённая диагностика)."
 }

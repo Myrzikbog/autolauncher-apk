@@ -7,3 +7,12 @@
 
 Лаунчер сам проверяет этот репозиторий: «Лаунчер» → «Обновление».
 Скачать вручную: [AutoLauncher.apk](https://github.com/Myrzikbog/autolauncher-apk/raw/main/AutoLauncher.apk)
+
+## Сервер диагностики (по желанию)
+
+`server/` — маленький приёмник диагностики для своего сервера (Google Cloud e2-micro и т.п.).
+Установка в окне SSH сервера:
+
+```
+curl -fsSL https://raw.githubusercontent.com/Myrzikbog/autolauncher-apk/main/server/setup.sh | sudo bash
+```
