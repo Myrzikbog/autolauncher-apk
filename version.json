@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "2.0",
   "apk": "AutoLauncher.apk",
-  "sha256": "a6f38cd004e584a99b953592d88c71c23bd9544d6219136fbd9a0b82cee607fa",
-  "notes": "Уведомления с телефона на магнитоле (нужно приложение PhoneCompanion.apk на телефоне)."
+  "sha256": "863eb289219ba096b1e49a5bfedf43752f7ba4769202e03bf3e936f91aef81fa",
+  "notes": "Режим исследования магнитолы и отметки для диагностики."
 }
