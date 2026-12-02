@@ -7,7 +7,8 @@ Auto Launcher diagnostics receiver. Python standard library only; runs behind Ca
   GET  /api/snapshot   header Authorization: Bearer <READ_TOKEN>   -> latest full report
   GET  /api/health     -> ok
 
-Config from the environment: INGEST_KEY, READ_TOKEN, DATA_DIR (default /var/lib/autolauncher), PORT (8787).
+Config from the environment: INGEST_KEY, READ_TOKEN, DATA_DIR (default /var/lib/autolauncher), BIND (127.0.0.1), PORT (8787).
+Also answers under /autolauncher/... so it can sit behind an existing site.
 """
 import hmac
 import json
@@ -49,14 +50,20 @@ class Handler(BaseHTTPRequestHandler):
     def reader(self) -> bool:
         return same(self.headers.get("Authorization", ""), "Bearer " + READ_TOKEN)
 
+    def route(self) -> str:
+        # Works both at the site root and behind a proxy under /autolauncher/.
+        p = urlparse(self.path).path
+        return p[len("/autolauncher"):] if p.startswith("/autolauncher/") else p
+
     def do_GET(self):
         url = urlparse(self.path)
+        route = self.route()
         q = parse_qs(url.query)
-        if url.path == "/api/health":
+        if route == "/api/health":
             return self.send(200, b"ok")
         if not self.reader():
             return self.send(401, b"unauthorized")
-        if url.path == "/api/events":
+        if route == "/api/events":
             try:
                 since = int(q.get("since", ["0"])[0])
                 limit = max(1, min(int(q.get("limit", ["2000"])[0]), 20000))
@@ -76,7 +83,7 @@ class Handler(BaseHTTPRequestHandler):
                             if t > since:
                                 out.append(line)
             return self.send(200, "".join(out[-limit:]).encode("utf-8"), "application/x-ndjson; charset=utf-8")
-        if url.path == "/api/snapshot":
+        if route == "/api/snapshot":
             try:
                 with open(SNAPSHOT, "rb") as f:
                     return self.send(200, f.read())
@@ -85,7 +92,7 @@ class Handler(BaseHTTPRequestHandler):
         return self.send(404, b"not found")
 
     def do_POST(self):
-        if urlparse(self.path).path != "/api/ingest":
+        if self.route() != "/api/ingest":
             return self.send(404, b"not found")
         if not same(self.headers.get("X-Key", ""), INGEST_KEY):
             return self.send(401, b"unauthorized")
@@ -117,4 +124,4 @@ class Handler(BaseHTTPRequestHandler):
 
 
 if __name__ == "__main__":
-    ThreadingHTTPServer(("127.0.0.1", PORT), Handler).serve_forever()
+    ThreadingHTTPServer((os.environ.get("BIND", "127.0.0.1"), PORT), Handler).serve_forever()

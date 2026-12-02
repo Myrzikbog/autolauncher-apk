@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "apk": "AutoLauncher.apk",
-  "sha256": "f891e8bea67ec8a1fde3cea50630d6fd8b6bb79c8d8b5a0ae85fd55bcfdfc8d5",
-  "notes": "Удалённая диагностика на ваш сервер (Лаунчер → Удалённая диагностика)."
+  "sha256": "a6f38cd004e584a99b953592d88c71c23bd9544d6219136fbd9a0b82cee607fa",
+  "notes": "Уведомления с телефона на магнитоле (нужно приложение PhoneCompanion.apk на телефоне)."
 }
