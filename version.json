@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
+  "versionCode": 13,
+  "versionName": "2.2",
   "apk": "AutoLauncher.apk",
-  "sha256": "c64678a8c710c9043b31e85da19f01354acef63942fe4993b215c68ab7d632ae",
-  "notes": "Исправлена ложная тревога аккумулятора при запуске двигателя, спидометр по GPS магнитолы, стабильнее связь с телефоном."
+  "sha256": "a84df2d182f0df56afaaec2373549a4e9695a2a388053bcb79f86d23c7582b5f",
+  "notes": "Пауза музыки, когда говорит ContraCam; без двойного окна звонка."
 }
