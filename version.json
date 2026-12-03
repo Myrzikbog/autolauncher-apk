@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
+  "versionCode": 15,
+  "versionName": "2.4",
   "apk": "AutoLauncher.apk",
-  "sha256": "36a1e1de33047beaff4329e8ea40e497955c8805c95dcaa0a72bac5081c91f7f",
-  "notes": "NewPipe вместо YouTube одной кнопкой, точный заряд телефона."
+  "sha256": "db4aca84ca218a0802ea07f1f4d4d3e365fd1ef6ee3f3e1d3437c6a469ab43dd",
+  "notes": "Новогодняя тема: снег на главном экране, кнопка ❄, снег по погоде."
 }
