@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
+  "versionCode": 14,
+  "versionName": "2.3",
   "apk": "AutoLauncher.apk",
-  "sha256": "a84df2d182f0df56afaaec2373549a4e9695a2a388053bcb79f86d23c7582b5f",
-  "notes": "Пауза музыки, когда говорит ContraCam; без двойного окна звонка."
+  "sha256": "36a1e1de33047beaff4329e8ea40e497955c8805c95dcaa0a72bac5081c91f7f",
+  "notes": "NewPipe вместо YouTube одной кнопкой, точный заряд телефона."
 }
