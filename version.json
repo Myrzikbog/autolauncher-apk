@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
+  "versionCode": 16,
+  "versionName": "2.5",
   "apk": "AutoLauncher.apk",
-  "sha256": "db4aca84ca218a0802ea07f1f4d4d3e365fd1ef6ee3f3e1d3437c6a469ab43dd",
-  "notes": "Новогодняя тема: снег на главном экране, кнопка ❄, снег по погоде."
+  "sha256": "0713f08476cbbe3901474d3c0e9c517b15e60eccbdd4ecf0de28d755c32029c9",
+  "notes": "ContraCam: короткие сигналы идут поверх музыки, пауза только на фразы."
 }
